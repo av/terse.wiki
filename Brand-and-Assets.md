@@ -99,6 +99,42 @@ Three constraints do most of the work:
 
 ---
 
+## Badges
+
+Badges use the same two colours as everything else: ink `#101014` as the label, amber `#d8863b` as the value. Style is `flat-square` throughout — never mix styles in one row.
+
+```
+labelColor=101014   value/count colour=d8863b   style=flat-square
+```
+
+**The traffic counter** lives in `_Footer.md`, which GitHub renders on every wiki page. One badge, one counter, every page counted once — putting a second copy on Home would double-count Home views.
+
+```markdown
+<a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fav%2Fterse%2Fwiki"><img
+  src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fav%2Fterse%2Fwiki&label=wiki%20visitors&labelColor=%23101014&countColor=%23d8863b&style=flat-square"
+  alt="Wiki visitors — total and today"></a>
+```
+
+`api/combined` shows `total / today`. The `path` is an opaque counter key, so the wiki (`…%2Fterse%2Fwiki`) and the repository (`…%2Fterse`) keep separate tallies — worth preserving, since it is the one way to tell whether the wiki earns its own traffic or only receives README spillover.
+
+**Identity badges** on [Home](Home) and in the README:
+
+| Badge | Endpoint |
+| --- | --- |
+| Claude Code plugin | `img.shields.io/badge/Claude%20Code-plugin-d8863b` |
+| Stars | `img.shields.io/github/stars/av/terse` |
+| Licence | `img.shields.io/github/license/av/terse` |
+| Source | `img.shields.io/badge/source-av%2Fterse-101014` |
+| Harbor, Discord | ink label, amber logo — the shared ecosystem badges |
+
+### Two things to know about counter accuracy
+
+**GitHub proxies third-party images through Camo.** visitorbadge sees Camo's request, not the reader's browser, so "visitors" means *page renders*, deduplicated as well as a proxy allows. It is a sound relative signal — trends, spikes after a post — and a soft absolute number. Every GitHub README counter shares this limitation.
+
+**Counters only count rendered pages.** Traffic arriving through search, an LLM answer citing the wiki, or a `git clone` of the wiki repo does not increment it. For the real picture, read it next to **Insights → Traffic** on the repository, which GitHub measures server-side.
+
+---
+
 ## Using the assets
 
 The assets are part of an MIT-licensed repository, so you may use them to refer to terse — in a blog post, a plugin directory listing, a comparison table, a talk.

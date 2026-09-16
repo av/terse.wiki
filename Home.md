@@ -1,5 +1,14 @@
 <img src="https://raw.githubusercontent.com/wiki/av/terse/assets/banner-home.png" alt="terse — three rules of decreasing length, the last one amber. The paragraph gets shorter, the task does not." width="100%">
 
+<p>
+  <a href="https://github.com/av/terse"><img src="https://img.shields.io/badge/Claude%20Code-plugin-d8863b?style=flat-square&labelColor=101014" alt="Claude Code plugin"></a>
+  <a href="https://github.com/av/terse"><img src="https://img.shields.io/github/stars/av/terse?style=flat-square&color=d8863b&labelColor=101014" alt="GitHub stars"></a>
+  <a href="https://github.com/av/terse/blob/main/LICENSE"><img src="https://img.shields.io/github/license/av/terse?style=flat-square&color=d8863b&labelColor=101014" alt="MIT licence"></a>
+  <a href="https://github.com/av/terse"><img src="https://img.shields.io/badge/source-av%2Fterse-101014?style=flat-square&logo=github&logoColor=d8863b" alt="av/terse repository"></a>
+  <a href="https://github.com/av/harbor"><img src="https://img.shields.io/badge/av-Harbor-101014?style=flat-square" alt="av/harbor"></a>
+  <a href="https://discord.gg/8nDRphrhSF"><img src="https://img.shields.io/badge/Discord-Harbor-101014?style=flat-square&logo=discord&logoColor=d8863b" alt="Discord"></a>
+</p>
+
 # terse — Claude Code Usage Limit Plugin Wiki
 
 **terse is a Claude Code plugin that tells the model how much of your 5-hour and weekly usage limit is left, phrased as instructions it can act on.** It injects a short `<budget>` block before your prompt once you cross 50% of the binding window, so Claude reads narrowly, batches tool calls, and lands the smallest correct diff instead of starting a six-file refactor with forty minutes of budget left.
