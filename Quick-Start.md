@@ -13,6 +13,8 @@ In a Claude Code session:
 /plugin install terse@terse
 ```
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/banner-install.png" alt="Two commands: /plugin marketplace add av/terse, then /plugin install terse@terse. Nothing to configure, silent until 50%." width="100%">
+
 Full detail: [Installation](Installation).
 
 ---

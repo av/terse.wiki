@@ -1,4 +1,4 @@
-### [terse](Home)
+<a href="Home"><img src="https://raw.githubusercontent.com/wiki/av/terse/assets/mark-sidebar.png" alt="terse — budget, where the model can see it" width="100%"></a>
 
 Usage-aware budget nudges for Claude Code
 

@@ -13,6 +13,8 @@
 
 A usage bar at 78% is information. It becomes a saving only when a human notices it, interprets it, and changes instruction. terse removes the human from that loop.
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-audience.png" alt="/usage draws a bar read by you, so you decide to slow down. terse writes a budget block read by the model, so it works tighter on its own." width="100%">
+
 ---
 
 ## terse vs `/usage`

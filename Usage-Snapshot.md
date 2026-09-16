@@ -65,7 +65,11 @@ Which of these your account has depends on your plan. Pro accounts typically exp
 
 ## Used vs elapsed: the column that matters
 
-A percentage on its own is not actionable. terse derives, per window:
+A percentage on its own is not actionable.
+
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-pace.png" alt="The same 78% used in three situations: 68% into the window is ordinary, 20% in will not last the afternoon, 95% in is nearly over anyway." width="100%">
+
+terse derives, per window:
 
 ```
 remainingMs = resets_at − now                       how long until it refills

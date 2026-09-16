@@ -7,6 +7,8 @@
 /plugin install terse@terse
 ```
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/banner-install.png" alt="Two commands: /plugin marketplace add av/terse, then /plugin install terse@terse. Nothing to configure, silent until 50%." width="100%">
+
 That is the whole install. There is nothing to configure, no API key, no account to create. terse stays silent until you cross 50% of your binding usage window.
 
 ---

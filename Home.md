@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/banner-home.png" alt="terse — three rules of decreasing length, the last one amber. The paragraph gets shorter, the task does not." width="100%">
+
 # terse — Claude Code Usage Limit Plugin Wiki
 
 **terse is a Claude Code plugin that tells the model how much of your 5-hour and weekly usage limit is left, phrased as instructions it can act on.** It injects a short `<budget>` block before your prompt once you cross 50% of the binding window, so Claude reads narrowly, batches tool calls, and lands the smallest correct diff instead of starting a six-file refactor with forty minutes of budget left.
@@ -39,6 +41,8 @@ This is a budget constraint, not a change to what was asked. Do the whole task, 
 
 > The scope of the work does not change. The spend on it does.
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-audience.png" alt="/usage draws a bar read by you, so you decide to slow down. terse writes a budget block read by the model, so it works tighter on its own." width="100%">
+
 ---
 
 ## Quick answers
@@ -64,6 +68,8 @@ This is a budget constraint, not a change to what was asked. Do the whole task, 
 | 50% | `watch` | narrow reads, answers instead of recaps |
 | 75% | `tighten` | no exploratory search, batched calls, smallest diff |
 | 90% | `land` | finish or checkpoint, start nothing new |
+
+<img src="https://raw.githubusercontent.com/av/terse/main/assets/poster-tiers.png" alt="Tier ladder: below 50% silent, 50% watch, 75% tighten, 90% land." width="100%">
 
 Full directive text and tuning: **[Budget Tiers](Budget-Tiers)**.
 

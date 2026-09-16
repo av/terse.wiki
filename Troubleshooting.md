@@ -8,6 +8,10 @@ node scripts/cli.js status
 
 The CLI runs the same code path as the hook, but — unlike the hook — it reports problems instead of exiting silently. Nearly every issue below is diagnosed by that one command.
 
+Before assuming something is broken, check this list — **most "terse is not working" reports are one of these five, working as designed:**
+
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-silence.png" alt="Five conditions that produce silence — TERSE_OFF, no snapshot, snapshot older than six hours, binding window below 50%, any error — and the one remaining case that produces a budget block." width="100%">
+
 ---
 
 ## Nothing is being injected

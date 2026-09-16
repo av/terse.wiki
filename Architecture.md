@@ -29,6 +29,8 @@ terse/
 | `scripts/config.js` | 57 | Configuration resolution |
 | `hooks/hooks.json` | 29 | Hook manifest |
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-architecture.png" alt="Each source file as a rule proportional to its line count, totalling 482 lines with zero dependencies." width="100%">
+
 ---
 
 ## Dependency graph

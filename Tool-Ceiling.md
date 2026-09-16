@@ -114,6 +114,8 @@ Every one of these results in the call being allowed through:
 | Binding window below `at` | Not there yet. |
 | Any unexpected error | Silent `exit 0` — the call proceeds. |
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-ceiling.png" alt="Five guards that each allow the call through, and the one path where every guard passed and the call is denied." width="100%">
+
 **The ceiling fails open, always.** A bug in terse can cost you tokens; it cannot stop you working.
 
 ---

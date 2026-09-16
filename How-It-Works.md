@@ -4,6 +4,8 @@
 
 There is no daemon, no network call, no token counting, and no state. Every run is a fresh read of a JSON file.
 
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-pipeline.png" alt="Five steps: UserPromptSubmit fires, read the snapshot, pick the binding window, match a tier, write the budget block to stdout." width="100%">
+
 ---
 
 ## The pipeline, end to end
@@ -129,6 +131,8 @@ terse returns `null` — injects nothing — in all of these cases:
 | No usable windows in the snapshot | Same. |
 | Snapshot older than `silentAfterMinutes` (default 360) | Acting on a stale number is worse than acting on none. |
 | Binding window below the lowest tier (default 50%) | A budget line on every prompt is itself a cost. |
+
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/diagram-silence.png" alt="Five conditions that produce silence, and the one remaining case that produces a budget block." width="100%">
 
 Between `staleAfterMinutes` (45) and `silentAfterMinutes` (360) terse still speaks, but attaches the snapshot's age to the header so the model discounts it appropriately.
 

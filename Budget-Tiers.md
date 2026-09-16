@@ -15,6 +15,8 @@ The tier is chosen by the **binding window** — whichever usage window is furth
 | 75% | `tighten` | stop searching, start converging |
 | 90% | `land` | close what is open, open nothing new |
 
+<img src="https://raw.githubusercontent.com/av/terse/main/assets/poster-tiers.png" alt="Tier ladder: below 50% silent — nothing injected at all; 50% watch — narrow reads, answers instead of recaps; 75% tighten — no exploring, batched calls, smallest diff; 90% land — finish or checkpoint, start nothing new." width="100%">
+
 ---
 
 ## `watch` — from 50%

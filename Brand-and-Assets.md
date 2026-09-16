@@ -57,6 +57,48 @@ The amber rule is the one that matters. It is not an accent colour to be sprinkl
 
 ---
 
+## Wiki graphics
+
+The diagrams in this wiki are generated, not drawn, so they stay correct when the numbers change. They live in the wiki repository under `assets/`, alongside the script that produces them.
+
+<img src="https://raw.githubusercontent.com/wiki/av/terse/assets/banner-home.png" alt="The terse mark at poster scale: three rules of decreasing length, the last one amber." width="100%">
+
+| File | Page | Subject |
+| --- | --- | --- |
+| `banner-home.png` | [Home](Home) | The mark at poster scale — *the paragraph gets shorter, the task does not.* |
+| `banner-install.png` | [Installation](Installation), [Quick Start](Quick-Start) | The two install commands. |
+| `diagram-pipeline.png` | [How It Works](How-It-Works) | The five steps between pressing enter and the model answering. |
+| `diagram-pace.png` | [Usage Snapshot](Usage-Snapshot) | The same 78% in three situations — why `Elapsed` is the column that matters. |
+| `diagram-silence.png` | [How It Works](How-It-Works), [Troubleshooting](Troubleshooting) | The five conditions that produce silence. |
+| `diagram-ceiling.png` | [Tool Ceiling](Tool-Ceiling) | The guard chain, every branch failing open. |
+| `diagram-architecture.png` | [Architecture](Architecture) | Each source file as a rule proportional to its line count. |
+| `diagram-audience.png` | [Home](Home), [Comparison](Comparison-and-Alternatives) | A bar read by you vs a block read by the model. |
+| `mark-sidebar.png` | sidebar | Small wide mark. |
+
+All are 1200×630 (the sidebar mark is 560×150), matching the repository posters.
+
+### Regenerating them
+
+```bash
+git clone https://github.com/av/terse.wiki.git
+cd terse.wiki/assets
+python3 generate.py
+```
+
+Requires Pillow and Source Code Pro installed system-wide (`adobe-source-code-pro-fonts` on Fedora, `fonts-source-code-pro` on Debian/Ubuntu, `brew install --cask font-source-code-pro` on macOS).
+
+`generate.py` holds the palette, the shared page chrome (eyebrow, wordmark, two footers), and one function per image. Adding a diagram means adding a function and a line at the bottom — the chrome and colours come for free, which is what keeps the set consistent.
+
+### The rules that keep the set coherent
+
+Three constraints do most of the work:
+
+1. **One amber mark per image**, always on the thing that binds — the stub rule, the `deny`, the `<budget>`, the window that will not last. If a second amber element appears, the first one stops meaning anything.
+2. **Rules, not bars or gauges.** Quantity is shown as a rule whose length is the quantity. `diagram-architecture.png` is the clearest case: the source files, sorted by length, are literally the logo.
+3. **The same frame every time** — eyebrow top-left, wordmark top-right, claim bottom-left, URL bottom-right, 96px margins. Only the middle changes.
+
+---
+
 ## Using the assets
 
 The assets are part of an MIT-licensed repository, so you may use them to refer to terse — in a blog post, a plugin directory listing, a comparison table, a talk.
